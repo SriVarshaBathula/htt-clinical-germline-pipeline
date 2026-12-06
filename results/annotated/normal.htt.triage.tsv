@@ -1,0 +1,3 @@
+sample	chrom	pos	ref	alt	qual	dp	gene	rsid	clnsig	clndn	triage_tier	acmg_inspired_rationale
+normal	chr4	3074932	A	C	225.417	49	HTT:3064|LOC109461479:109461479|LOC129929027:129929027	.	Benign	not_specified	Tier 4 - Benign / Likely Benign	BA1/BS1/BP4-like (ClinVar benign/likely benign classification)
+normal	chr4	3075082	A	C	225.417	63	HTT:3064|LOC129992103:129992103	868348450	Benign/Likely_benign	not_specified|not_provided	Tier 4 - Benign / Likely Benign	BA1/BS1/BP4-like (ClinVar benign/likely benign classification)

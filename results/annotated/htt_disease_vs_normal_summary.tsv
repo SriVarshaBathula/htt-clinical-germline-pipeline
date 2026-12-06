@@ -1,0 +1,7 @@
+sample	chrom	pos	ref	alt	qual	dp	gene	rsid	clnsig	clndn	triage_tier	acmg_inspired_rationale
+normal	chr4	3074932	A	C	225.417	49	HTT:3064|LOC109461479:109461479|LOC129929027:129929027	.	Benign	not_specified	Tier 4 - Benign / Likely Benign	BA1/BS1/BP4-like (ClinVar benign/likely benign classification)
+normal	chr4	3075082	A	C	225.417	63	HTT:3064|LOC129992103:129992103	868348450	Benign/Likely_benign	not_specified|not_provided	Tier 4 - Benign / Likely Benign	BA1/BS1/BP4-like (ClinVar benign/likely benign classification)
+disease	chr4	3074925	ca	c	130.416	38	HTT:3064|LOC109461479:109461479|LOC129929027:129929027	.	Likely_pathogenic	Huntington_disease	Tier 1 - Known Pathogenic/Likely Pathogenic	PS1/PP5-like (ClinVar pathogenic evidence; confirm phase/zygosity & repeat status)
+disease	chr4	3075120	C	A	225.417	52	HTT:3064	.	Novel_Unannotated	Not_in_ClinVar	Tier 3 - Novel SNV Candidate	PM2/PP3-like (Absent from ClinVar slice; evaluate missense/synonymous/splice impact)
+disease	chr4	3086970	C	T	193.416	40	HTT:3064	770370500	Uncertain_significance	not_provided	Tier 2 - Known VUS / Conflicting	VUS (Insufficient/conflicting clinical evidence; needs segregation/functional data)
+disease	chr4	3087010	C	A	225.417	40	HTT:3064	.	Novel_Unannotated	Not_in_ClinVar	Tier 3 - Novel SNV Candidate	PM2/PP3-like (Absent from ClinVar slice; evaluate missense/synonymous/splice impact)

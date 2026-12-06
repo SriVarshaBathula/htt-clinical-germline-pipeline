@@ -1,0 +1,44 @@
+##fileformat=VCFv4.2
+##FILTER=<ID=PASS,Description="All filters passed">
+##bcftoolsVersion=1.25+htslib-1.25
+##bcftoolsCommand=mpileup -Ou -f chr4.fa -r chr4:3074000-3246000 -a FORMAT/DP,DP disease.sorted.bam
+##reference=file://chr4.fa
+##contig=<ID=chr4,length=190214555>
+##ALT=<ID=*,Description="Represents allele(s) other than observed.">
+##INFO=<ID=INDEL,Number=0,Type=Flag,Description="Indicates that the variant is an INDEL.">
+##INFO=<ID=IDV,Number=1,Type=Integer,Description="Maximum number of raw reads supporting an indel">
+##INFO=<ID=IMF,Number=1,Type=Float,Description="Maximum fraction of raw reads supporting an indel">
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Raw read depth">
+##INFO=<ID=VDB,Number=1,Type=Float,Description="Variant Distance Bias for filtering splice-site artefacts in RNA-seq data (bigger is better)",Version="3">
+##INFO=<ID=RPBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Read Position Bias (closer to 0 is better)">
+##INFO=<ID=MQBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Mapping Quality Bias (closer to 0 is better)">
+##INFO=<ID=BQBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Base Quality Bias (closer to 0 is better)">
+##INFO=<ID=MQSBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Mapping Quality vs Strand Bias (closer to 0 is better)">
+##INFO=<ID=SCBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Soft-Clip Length Bias (closer to 0 is better)">
+##INFO=<ID=SGB,Number=1,Type=Float,Description="Segregation based metric, http://samtools.github.io/bcftools/rd-SegBias.pdf">
+##INFO=<ID=MQ0F,Number=1,Type=Float,Description="Fraction of MQ0 reads (smaller is better)">
+##FORMAT=<ID=PL,Number=G,Type=Integer,Description="List of Phred-scaled genotype likelihoods">
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description="Number of high-quality bases">
+##FORMAT=<ID=AD,Number=R,Type=Integer,Description="Allelic depths (high-quality bases)">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##INFO=<ID=AC,Number=A,Type=Integer,Description="Allele count in genotypes for each ALT allele, in the same order as listed">
+##INFO=<ID=AN,Number=1,Type=Integer,Description="Total number of alleles in called genotypes">
+##INFO=<ID=DP4,Number=4,Type=Integer,Description="Number of high-quality ref-forward , ref-reverse, alt-forward and alt-reverse bases">
+##INFO=<ID=MQ,Number=1,Type=Float,Description="Average mapping quality">
+##bcftools_callVersion=1.25+htslib-1.25
+##bcftools_callCommand=call -mv -Ou; Date=Sun Dec  6 09:45:05 2026
+##bcftools_normVersion=1.25+htslib-1.25
+##bcftools_normCommand=norm -m -any -f chr4.fa -Ou; Date=Sun Dec  6 09:45:05 2026
+##bcftools_filterVersion=1.25+htslib-1.25
+##bcftools_filterCommand=filter -i 'QUAL>=20 && INFO/DP>=5' -Oz -o disease.htt.filtered.vcf.gz; Date=Sun Dec  6 09:45:05 2026
+##INFO=<ID=CLNSIG,Number=.,Type=String,Description="Aggregate germline classification for this single variant; multiple values are separated by a vertical bar">
+##INFO=<ID=CLNDN,Number=.,Type=String,Description="ClinVar's preferred disease name for the concept specified by disease identifiers in CLNDISDB">
+##INFO=<ID=GENEINFO,Number=1,Type=String,Description="Gene(s) for the variant reported as gene symbol:gene id. The gene symbol and id are delimited by a colon (:) and each pair is delimited by a vertical bar (|)">
+##INFO=<ID=RS,Number=.,Type=String,Description="dbSNP ID (i.e. rs number)">
+##bcftools_annotateVersion=1.25+htslib-1.25
+##bcftools_annotateCommand=annotate -a clinvar_htt_chr4.vcf.gz -c INFO/CLNSIG,INFO/CLNDN,INFO/GENEINFO,INFO/RS -Ov -o disease.htt.clinvar.vcf disease.htt.filtered.vcf.gz; Date=Sun Dec  6 10:02:33 2026
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	disease
+chr4	3074925	.	ca	c	130.416	PASS	INDEL;IDV=38;IMF=1;DP=38;VDB=0.138755;SGB=-0.693097;MQSBZ=0;BQBZ=0;MQ0F=0;AC=2;AN=2;DP4=0,0,28,2;MQ=60;CLNSIG=Likely_pathogenic;CLNDN=Huntington_disease;GENEINFO=HTT:3064|LOC109461479:109461479|LOC129929027:129929027	GT:PL:DP:AD	1/1:160,90,0:30:0,30
+chr4	3075120	.	C	A	225.417	PASS	DP=52;VDB=0.0133699;SGB=-0.693147;MQSBZ=0;MQ0F=0;AC=2;AN=2;DP4=0,0,22,29;MQ=60	GT:PL:DP:AD	1/1:255,154,0:51:0,51
+chr4	3086970	.	C	T	193.416	PASS	DP=40;VDB=6.82508e-10;SGB=-0.693145;MQ0F=0;AC=2;AN=2;DP4=0,0,40,0;MQ=60;CLNSIG=Uncertain_significance;CLNDN=not_provided;GENEINFO=HTT:3064;RS=770370500	GT:PL:DP:AD	1/1:223,120,0:40:0,40
+chr4	3087010	.	C	A	225.417	PASS	DP=40;VDB=0.98017;SGB=-0.693145;MQSBZ=0;MQ0F=0;AC=2;AN=2;DP4=0,0,31,9;MQ=60	GT:PL:DP:AD	1/1:255,120,0:40:0,40
